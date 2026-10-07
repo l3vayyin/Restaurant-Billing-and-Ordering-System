@@ -1,0 +1,7 @@
+Monday   : RM 15.37
+Tuesday  : RM 0
+Wednesday: RM 0
+Thursday : RM 0
+Friday   : RM 0
+Saturday : RM 0
+Sunday   : RM 0
